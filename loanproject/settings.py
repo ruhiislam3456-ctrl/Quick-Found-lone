@@ -119,6 +119,10 @@ STATIC_URL = 'static/'
 LOGIN_REDIRECT_URL = '/dashboard/'
 LOGOUT_REDIRECT_URL = '/'
 
-ALLOWED_HOSTS = ['your-render-app-name.onrender.com']
+import os
 
-DEBUG = False
+SECRET_KEY = os.environ.get('SECRET_KEY')
+
+DEBUG = os.environ.get('DEBUG') == 'True'
+
+ALLOWED_HOSTS = os.environ.get('ALLOWED_HOSTS').split(',')

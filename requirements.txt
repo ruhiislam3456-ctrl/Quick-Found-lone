@@ -11,9 +11,11 @@ Django==6.0.2
 djangorestframework==3.16.1
 djangorestframework_simplejwt==5.5.1
 frozenlist==1.8.0
+gunicorn==25.1.0
 idna==3.11
 multidict==6.7.1
 numpy==2.4.1
+packaging==26.0
 pandas==3.0.0
 pillow==12.1.1
 propcache==0.4.1
@@ -31,4 +33,5 @@ tzdata==2025.3
 tzlocal==5.3.1
 urllib3==2.6.3
 websockets==16.0
+whitenoise==6.11.0
 yarl==1.22.0
