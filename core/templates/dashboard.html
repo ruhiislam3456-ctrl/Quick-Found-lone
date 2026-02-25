@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard - QuickFund{% endblock %}
+
+{% block content %}
+<h2 style="color:#ffffff;">Welcome {{ request.user.username }}</h2>
+
+<div class="card">
+    <h4>ঋণ গ্রহণযোগ্য সীমা (৳)</h4>
+    <h1>{{ loan_limit }}</h1>
+    <p>Total Loan Taken: {{ total_loan }}</p>
+
+    <a href="{% url 'loan_step1' %}" class="btn">এখনই আবেদন করুন</a>
+    <a href="{% url 'loan_history' %}" class="btn history">My Loan History</a>
+</div>
+
+<a href="{% url 'logout' %}" class="btn logout">Logout</a>
+{% endblock %}

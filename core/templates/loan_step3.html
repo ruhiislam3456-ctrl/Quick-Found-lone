@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Loan Apply - Step 3{% endblock %}
+
+{% block content %}
+<div class="card">
+<h2>Loan Apply - Step 3</h2>
+
+<p><strong>Full Name:</strong> {{ full_name }}</p>
+<p><strong>Phone:</strong> {{ phone }}</p>
+<p><strong>Loan Amount:</strong> {{ amount }}</p>
+<p><strong>Months:</strong> {{ months }}</p>
+<p><strong>Interest (% per month):</strong> 7.6</p>
+<p><strong>Monthly Payment:</strong> {{ monthly_payment }}</p>
+<p><strong>Total Payment:</strong> {{ total_payment }}</p>
+
+<form method="POST">
+    {% csrf_token %}
+    <button type="submit" class="btn">Confirm & Submit</button>
+</form>
+</div>
+{% endblock %}

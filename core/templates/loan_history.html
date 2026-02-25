@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}Loan History{% endblock %}
+
+{% block content %}
+<h2>My Loan History</h2>
+<table border="1" width="90%" style="margin:auto; border-collapse: collapse;">
+<tr>
+    <th>Amount</th>
+    <th>Months</th>
+    <th>Status</th>
+    <th>Monthly Payment</th>
+    <th>Total Payment</th>
+    <th>Date</th>
+</tr>
+{% for loan in loans %}
+<tr>
+    <td>{{ loan.amount }}</td>
+    <td>{{ loan.months }}</td>
+    <td>{{ loan.status }}</td>
+    <td>{{ loan.monthly_payment }}</td>
+    <td>{{ loan.total_payment }}</td>
+    <td>{{ loan.created_at|date:"d M Y H:i" }}</td>
+</tr>
+{% empty %}
+<tr><td colspan="6">No loans yet.</td></tr>
+{% endfor %}
+</table>
+{% endblock %}
